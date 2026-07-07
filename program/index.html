@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Program & Materials — Istituto Sacerdos 2026</title>
+<meta name="description" content="Full course program with speaker biographies, conference materials, and daily calendar for SACERDOS 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../">
+      <span class="brand-logos">
+        <img src="../assets/upra-logo.png" alt="Ateneo Pontificio Regina Apostolorum (UPRA)">
+        <img src="../assets/sacerdos-logo.png" alt="SACERDOS">
+      </span>
+      <span class="brand-text">
+        <span class="brand-title">Istituto Sacerdos</span>
+        <span class="brand-sub" id="headerSub">2026 · Program</span>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="#" id="backToLang">← Back</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <h1 id="pageTitle">Course Program &amp; Materials</h1>
+    <p class="hero-sub" id="pageSubtitle">Daily schedule, speaker biographies, and downloadable conference materials — June 24 to July 22, 2026.</p>
+  </div>
+</section>
+
+<main class="content">
+  <div class="search-panel sticky-search" style="margin-top:0;margin-bottom:20px;">
+    <div class="search-row">
+      <div class="search-field">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="programSearch" type="text" placeholder="Search by speaker or title…" autocomplete="off">
+      </div>
+    </div>
+  </div>
+
+  <p class="results-meta" id="progStatus">Loading program…</p>
+  <div id="programList" class="calendar-list"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>SACERDOS 2026</strong><br>
+      <span id="footerLine">Formation program for seminary formators — Rome</span>
+    </div>
+    <div class="footer-links">
+      <a class="footer-btn" id="moreSacerdos" href="https://www.upra.org/facolta-e-istituti/istituti/istituto-sacerdos/" target="_blank" rel="noopener">More about Sacerdos</a>
+      <a class="footer-btn" id="moreApra" href="https://www.upra.org" target="_blank" rel="noopener">More about APRA</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Speaker / Bio modal -->
+<div class="modal-overlay" id="speakerModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="smSpeaker">
+    <button type="button" class="modal-close" id="smClose" aria-label="Close">&times;</button>
+    <div class="speaker-modal-header" id="smHeader" style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+      <img id="smPhoto" class="speaker-modal-photo" src="" alt="" hidden>
+      <div>
+        <h2 class="talk-speaker" id="smSpeaker"></h2>
+        <p class="talk-role" id="smRole" style="margin:2px 0 0;"></p>
+      </div>
+    </div>
+    <div id="smBio" style="font-size:14px;line-height:1.65;margin-top:12px;"></div>
+  </div>
+</div>
+
+<!-- Materials modal -->
+<div class="modal-overlay" id="materialsModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mmSpeaker">
+    <button type="button" class="modal-close" id="mmClose" aria-label="Close">&times;</button>
+    <h2 class="talk-speaker" id="mmSpeaker"></h2>
+    <div class="materials-list-header" id="mmHeader">
+      <label class="select-all-label">
+        <input type="checkbox" id="mmSelectAll" checked>
+        <span id="mmSelectLabel">Select all</span>
+      </label>
+      <button type="button" class="download-selected-btn" id="mmDownloadSelected">Download ↓</button>
+    </div>
+    <div class="materials-list" id="mmList"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous"></script>
+<script src="translations.js"></script>
+<script src="program.js"></script>
+</body>
+</html>

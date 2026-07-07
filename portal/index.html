@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Istituto Sacerdos — Conference Materials</title>
+<meta name="description" content="Download handouts, slides, and supplementary materials from the SACERDOS 2026 formators' program, in Italian, English, Spanish, and French.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-logos">
+        <img src="../assets/upra-logo.png" alt="Ateneo Pontificio Regina Apostolorum (UPRA)">
+        <img src="../assets/sacerdos-logo.png" alt="SACERDOS">
+      </span>
+      <span class="brand-text">
+        <span class="brand-title">Istituto Sacerdos</span>
+        <span class="brand-sub">2026 · Materials Portal</span>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="../">← Course Home</a>
+      
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <h1>Conference Materials</h1>
+    <p class="hero-sub">Handouts, slides, and supplementary materials from every speaker in the program — available in Italian, English, Spanish, and French.</p>
+  </div>
+</section>
+
+<main class="content">
+
+  <section class="search-panel" aria-label="Search and filter materials">
+    <div class="search-row">
+      <div class="search-field">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="searchInput" type="text" placeholder="Search by speaker, presentation title, or date…" autocomplete="off">
+      </div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-group" id="langFilters">
+        <span class="filter-label">Language:</span>
+        <button class="chip active" data-lang="all">All</button>
+        <button class="chip" data-lang="en">English</button>
+        <button class="chip" data-lang="es">Español</button>
+        <button class="chip" data-lang="it">Italiano</button>
+        <button class="chip" data-lang="fr">Français</button>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">Date:</span>
+        <select id="dateFilter">
+          <option value="all">All dates</option>
+        </select>
+      </div>
+      <button class="clear-btn" id="clearFilters">Clear filters</button>
+    </div>
+  </section>
+
+  <section class="results-meta">
+    <span id="resultCount">Loading talks…</span>
+  </section>
+
+  <section class="cards-grid" id="cardsGrid" aria-live="polite"></section>
+
+  <p class="empty-state" id="emptyState" hidden>No talks match your search. Try a different speaker, title, date, or language.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>SACERDOS 2026</strong><br>
+      Formation program for seminary formators — Rome
+    </div>
+    <div>
+      <a class="footer-btn" href="https://www.upra.org/facolta-e-istituti/istituti/istituto-sacerdos/" target="_blank" rel="noopener">More about Sacerdos</a>
+      <a class="footer-btn" href="https://www.upra.org" target="_blank" rel="noopener">More about APRA</a>
+    </div>
+  </div>
+</footer>
+
+<template id="cardTemplate">
+  <article class="talk-card">
+    <h2 class="talk-speaker"></h2>
+    <p class="talk-role"></p>
+    <div class="sessions-list"></div>
+    <div class="materials-summary">
+      <span class="materials-count"></span>
+      <div class="materials-actions">
+        <button type="button" class="download-all-btn" hidden>Download all ↓</button>
+        <button type="button" class="view-materials-btn" hidden>View materials</button>
+      </div>
+    </div>
+  </article>
+</template>
+
+<div class="modal-overlay" id="modalOverlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalSpeaker">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h2 class="talk-speaker" id="modalSpeaker"></h2>
+    <p class="talk-role" id="modalRole"></p>
+    <div class="sessions-list" id="modalSessionsList"></div>
+    <div class="materials-list-header" id="modalMaterialsHeader" hidden>
+      <label class="select-all-label">
+        <input type="checkbox" id="modalSelectAll" checked>
+        Select all
+      </label>
+      <button type="button" class="download-selected-btn" id="modalDownloadSelected">Download selected ↓</button>
+    </div>
+    <div class="materials-list" id="modalMaterialsList"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

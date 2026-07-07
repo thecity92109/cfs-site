@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2026-06-24",
+    "time_of_day": "Morning",
+    "title": "General Audience with the Holy Father",
+    "type": "event",
+    "optional": false
+  },
+  {
+    "date": "2026-06-25",
+    "time_of_day": "All day",
+    "title": "Retreat",
+    "type": "retreat",
+    "optional": false
+  },
+  {
+    "date": "2026-06-26",
+    "time_of_day": "All day",
+    "title": "Retreat",
+    "type": "retreat",
+    "optional": false
+  },
+  {
+    "date": "2026-06-27",
+    "time_of_day": "All day",
+    "title": "Retreat",
+    "type": "retreat",
+    "optional": false
+  },
+  {
+    "date": "2026-06-28",
+    "time_of_day": "All day",
+    "title": "Exploring Rome in small groups (St. Mary Major's, St. John Lateran)",
+    "type": "outing",
+    "optional": true
+  },
+  {
+    "date": "2026-07-02",
+    "time_of_day": "Afternoon",
+    "title": "Afternoon off",
+    "type": "day_off",
+    "optional": false
+  },
+  {
+    "date": "2026-07-04",
+    "time_of_day": "Afternoon",
+    "title": "Afternoon off",
+    "type": "day_off",
+    "optional": false
+  },
+  {
+    "date": "2026-07-05",
+    "time_of_day": "All day",
+    "title": "Pilgrimage to the Catacombs and St. Paul Outside the Walls",
+    "type": "pilgrimage",
+    "optional": true
+  },
+  {
+    "date": "2026-07-09",
+    "time_of_day": "All day",
+    "title": "Day off",
+    "type": "day_off",
+    "optional": false
+  },
+  {
+    "date": "2026-07-11",
+    "time_of_day": "Afternoon",
+    "title": "Afternoon off",
+    "type": "day_off",
+    "optional": false
+  },
+  {
+    "date": "2026-07-12",
+    "time_of_day": "All day",
+    "title": "Pilgrimage to Nettuno (Shrine of St. Maria Goretti), trip to the beach",
+    "type": "pilgrimage",
+    "optional": true
+  },
+  {
+    "date": "2026-07-16",
+    "time_of_day": "All day",
+    "title": "Pilgrimage to Assisi",
+    "type": "pilgrimage",
+    "optional": true
+  },
+  {
+    "date": "2026-07-17",
+    "time_of_day": "Afternoon",
+    "title": "Visit to the Vatican Museums",
+    "type": "outing",
+    "optional": false
+  },
+  {
+    "date": "2026-07-19",
+    "time_of_day": "All day",
+    "title": "Day off",
+    "type": "day_off",
+    "optional": false
+  },
+  {
+    "date": "2026-07-21",
+    "time_of_day": "Afternoon",
+    "title": "Afternoon off",
+    "type": "day_off",
+    "optional": false
+  },
+  {
+    "date": "2026-07-22",
+    "time_of_day": "Afternoon",
+    "title": "Graduation ceremony",
+    "type": "ceremony",
+    "optional": false
+  }
+]

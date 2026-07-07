@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Calendar — Istituto Sacerdos 2026</title>
+<meta name="description" content="Full day-by-day calendar for the SACERDOS 2026 International Seminary Formators Course.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../">
+      <span class="brand-logos">
+        <img src="../assets/upra-logo.png" alt="Ateneo Pontificio Regina Apostolorum (UPRA)">
+        <img src="../assets/sacerdos-logo.png" alt="SACERDOS">
+      </span>
+      <span class="brand-text">
+        <span class="brand-title">Istituto Sacerdos</span>
+        <span class="brand-sub">2026 · General Calendar</span>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="../portal/">Materials Portal ↗</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <a class="lang-page-back" href="#" id="backToLang">← Back</a>
+    <h1>General Calendar</h1>
+    <p class="hero-sub">Every day of the course — June 24 to July 22, 2026: conferences, Masses, retreat days, pilgrimages, outings, and days off.</p>
+  </div>
+</section>
+
+<main class="content">
+  <p class="results-meta" id="calStatus">Loading calendar…</p>
+  <div class="calendar-list" id="calendarList"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>SACERDOS 2026</strong><br>
+      Formation program for seminary formators — Rome
+    </div>
+    <div>
+      <a class="footer-btn" href="https://www.upra.org/facolta-e-istituti/istituti/istituto-sacerdos/" target="_blank" rel="noopener">More about Sacerdos</a>
+      <a class="footer-btn" href="https://www.upra.org" target="_blank" rel="noopener">More about APRA</a>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="calSpeakerModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="calModalSpeaker">
+    <button type="button" class="modal-close" id="calModalClose" aria-label="Close">&times;</button>
+    <div class="speaker-modal-header">
+      <img class="speaker-modal-photo" id="calModalPhoto" src="" alt="" hidden>
+      <div>
+        <h2 class="talk-speaker" id="calModalSpeaker"></h2>
+        <p class="talk-role" id="calModalRoleLine" style="margin:2px 0 0;"></p>
+      </div>
+    </div>
+    <p class="talk-role has-bio" id="calModalBio" style="margin-top:10px;"></p>
+  </div>
+</div>
+
+<script src="calendar.js"></script>
+</body>
+</html>
